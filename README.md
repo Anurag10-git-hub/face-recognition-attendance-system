@@ -1,34 +1,120 @@
-# Face Recognition and Attendance Project
+# 📸 Face Recognition Attendance System
 
-[![Watch Video](https://github.com/murtazahassan/Face-Recognition/blob/master/tumbnail.jpg)](https://youtu.be/sz25xxF_AVE)
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv)
+![face\_recognition](https://img.shields.io/badge/face--recognition-AI-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-In this video we are going to learn how to perform Facial recognition with high accuracy. We will first briefly go through the theory and learn the basic implementation. Then we will create an Attendance project that will use webcam to detect faces and record the attendance live in an excel sheet. 
+A real-time **Face Recognition Attendance System** that detects and recognizes faces using a webcam and automatically marks attendance with timestamps.
 
+---
 
-Product Links:
+## 🚀 Features
 
-Tello Combo Pack: 
+* 🎥 Real-time face detection
+* 🧠 Face recognition using encoded images
+* 📝 Automatic attendance logging
+* ⚡ Fast and lightweight system
+* 🧩 Beginner-friendly project
 
-https://amzn.to/2TZpsJy
+---
 
-Tello:
+## 🛠️ Tech Stack
 
-https://amzn.to/2t4l2pW 
+* **Python**
+* **OpenCV (cv2)**
+* **NumPy**
+* **face_recognition**
+* **datetime**
 
-Recommend Webcam for Computer Vision:
+---
 
-https://amzn.to/2MNtVKZ
+## 📁 Project Structure
 
-Budget Webcam:
+```
+Face-Recognition/
+│── attendanceProject.py        
+│── basics.py                  
+│── README.md                                
+│── visualStudio.jpg           
+│── vs-installer-workloads.png 
+```
 
-https://amzn.to/2ZP47Ug
+---
 
-Links:
+## ⚙️ Installation
 
-OpenCV Python Complete Course:
+### 1️⃣ Clone the Repository
 
-https://www.youtube.com/watch?v=CJXIjApHYVs&list=PLMoSUbG1Q_r_sc0x7ndCsqdIkL7dwrmNF
+```bash
+git clone https://github.com/your-username/face-recognition-attendance.git
+cd face-recognition-attendance
+```
 
-How to install Opencv in Python:
+### 2️⃣ Install Dependencies
 
-https://youtu.be/CJXIjApHYVs
+```bash
+pip install opencv-python numpy face_recognition
+```
+
+> ⚠️ If `face_recognition` fails, install `dlib` manually.
+
+---
+
+## ▶️ Usage
+
+```bash
+python attendanceProject.py
+```
+
+* Webcam will open
+* Faces will be detected and recognized
+* Attendance will be stored automatically
+
+---
+
+## 🧠 How It Works
+
+1. Load known images
+2. Encode faces
+3. Capture video from webcam
+4. Match detected faces with stored encodings
+5. Mark attendance with timestamp
+
+---
+
+## 🖼️ Project Preview
+
+## ⚡ Future Improvements
+
+* GUI interface (Tkinter / PyQt)
+* Database integration (MySQL / Firebase)
+* Web or mobile deployment
+* Improved accuracy & performance
+
+---
+
+## 👨‍💻 Author
+
+**Anurag Kanojiya**
+
+* 🎓 Engineer
+* 🤖 Robotics Workshop Organizer
+
+🔗 Connect with me:
+
+* GitHub: https://github.com/Anurag10-git-hub
+* LinkedIn: https://www.linkedin.com/in/anurag-kanojiya-758413382
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome. For major changes, open an issue first.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
