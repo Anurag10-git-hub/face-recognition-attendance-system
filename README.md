@@ -100,7 +100,6 @@ python attendanceProject.py
 **Anurag Kanojiya**
 
 * 🎓 Engineer
-* 🤖 Robotics Workshop Organizer
 
 🔗 Connect with me:
 
